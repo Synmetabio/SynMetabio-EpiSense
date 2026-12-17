@@ -6,7 +6,7 @@
 
 扫码打开本下载页：
 
-![TactileScope GitHub 下载页二维码](./assets/TactileScope-download-QR.png)
+<img src="./assets/TactileScope-download-QR.png" alt="TactileScope GitHub 下载页二维码" width="180">
 
 ## 功能演示
 
@@ -21,7 +21,7 @@
 
 扫码在手机上观看演示视频：
 
-![EpiSense 功能演示视频二维码](./assets/EPISENSE-video-QR.png)
+<img src="./assets/EPISENSE-video-QR.png" alt="EpiSense 功能演示视频二维码" width="220">
 
 ## 下载软件
 

@@ -39,7 +39,7 @@
 
 ## 用户手册
 
-- 中文使用说明 V1.0.0：[预览](./manual-cn.md) · [下载 PDF](https://github.com/Synmetabio/SynMetabio-TactileScope/releases/download/v1.0.0/TactileScope-1.0.0-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E_CN.pdf)
+- 中文使用说明 V1.0.0：[预览](./manual-cn.md) · [下载 PDF](https://github.com/Synmetabio/SynMetabio-TactileScope/releases/download/v1.0.0/TactileScope-1.0.0-User-Manual_CN.pdf)
 - User Manual V1.0.0（English）：[Preview](./manual-en.md) · [Download PDF](https://github.com/Synmetabio/SynMetabio-TactileScope/releases/download/v1.0.0/TactileScope-1.0.0-User-Manual_EN.pdf)
 
 预览版支持站内搜索和复制命令、路径与配置；需要原始版式或打印时请下载 PDF。

@@ -1,6 +1,6 @@
 # SynMetabio TactileScope 使用说明 V1.0.0
 
-[返回下载页](./README.md) · [下载完整 PDF](https://github.com/Synmetabio/SynMetabio-TactileScope/releases/download/v1.0.0/TactileScope-1.0.0-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E_CN.pdf)
+[返回下载页](./README.md) · [下载完整 PDF](https://github.com/Synmetabio/SynMetabio-TactileScope/releases/download/v1.0.0/TactileScope-1.0.0-User-Manual_CN.pdf)
 
 > 本页是可直接搜索和复制内容的预览版。需要原始版式、界面截图或打印时，请下载 PDF。
 
@@ -425,4 +425,4 @@ meta 记录处理配置、版本和采样信息。
 
 ---
 
-[返回下载页](./README.md) · [下载完整 PDF](https://github.com/Synmetabio/SynMetabio-TactileScope/releases/download/v1.0.0/TactileScope-1.0.0-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E_CN.pdf)
+[返回下载页](./README.md) · [下载完整 PDF](https://github.com/Synmetabio/SynMetabio-TactileScope/releases/download/v1.0.0/TactileScope-1.0.0-User-Manual_CN.pdf)

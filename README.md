@@ -21,7 +21,7 @@
 
 扫码在手机上观看演示视频：
 
-<img src="./assets/EPISENSE-video-QR.png" alt="EpiSense 功能演示视频二维码" width="220">
+<img src="./assets/EPISENSE-video-QR.png" alt="EpiSense 功能演示视频二维码" width="180">
 
 ## 下载软件
 

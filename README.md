@@ -45,13 +45,18 @@ SynMetabio-EpiSense 是面向 EpiSense 8×8 柔性电容触觉阵列的实时监
 
 - 中文使用说明 V1.0.0：[下载 PDF](https://github.com/Synmetabio/SynMetabio-EpiSense/releases/download/v1.0.0/User-Manual_SynMetabio_EpiSense_v1.0_CN.pdf)
 - User Manual V1.0.0（English）：[Download PDF](https://github.com/Synmetabio/SynMetabio-EpiSense/releases/download/v1.0.0/User_Manual_SynMetabio_EpiSense_v1.0_EN.pdf)
-- 发布包文件校验：[SHA256SUMS](https://github.com/Synmetabio/SynMetabio-EpiSense/releases/download/v1.0.0/SHA256SUMS)
 
 使用手册包含软件功能、设备连接、基线标定、实时监测、动作识别、数据录制与回放及常见问题说明。
 
+## 文件校验
+
+发布包附带的 [SHA256SUMS](https://github.com/Synmetabio/SynMetabio-EpiSense/releases/download/v1.0.0/SHA256SUMS) 列出了三个平台安装包和两份手册的 SHA-256。Windows 可用 `certutil -hashfile <文件名> SHA256` 核对；macOS/Linux 可在发布包目录执行 `shasum -a 256 -c SHA256SUMS`。
+
+> GitHub Release 中中文手册附件的下载文件名为 `User-Manual_SynMetabio_EpiSense_v1.0_CN.pdf`，对应 `SHA256SUMS` 中的 `使用说明_SynMetabio_EpiSense_v1.0_CN.pdf`。整包校验时请保留发布包原始文件名；单独校验下载附件前请先重命名，或直接按对应 SHA-256 值核对。
+
 ## 版本说明
 
-软件包和手册均在文件名中标明版本。发布新版本时会新增对应版本的最终发布包、手册和校验文件，并更新此页及 GitHub Release 链接；旧版本文件可保留供用户下载。
+软件包和手册均在文件名中标明版本。发布新版本时会在仓库根目录新增对应版本文件，并更新此页链接；旧版本文件可保留供用户下载。
 
 > 演示视频中的示例仅用于功能展示，不是真实测量记录，不能用于科研、质检或验收结论。
 

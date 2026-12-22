@@ -43,8 +43,8 @@ SynMetabio-EpiSense 是面向 EpiSense 8×8 柔性电容触觉阵列的实时监
 
 ## 用户手册
 
-- 中文使用说明 V1.0.0：[下载 PDF](https://github.com/Synmetabio/SynMetabio-EpiSense/releases/download/v1.0.0/User-Manual_SynMetabio_EpiSense_v1.0_CN.pdf)
-- User Manual V1.0.0（English）：[Download PDF](https://github.com/Synmetabio/SynMetabio-EpiSense/releases/download/v1.0.0/User_Manual_SynMetabio_EpiSense_v1.0_EN.pdf)
+- 中文使用说明 V1.0.0：[预览](./manual-cn.md) · [下载 PDF](https://github.com/Synmetabio/SynMetabio-EpiSense/releases/download/v1.0.0/User-Manual_SynMetabio_EpiSense_v1.0_CN.pdf)
+- User Manual V1.0.0（English）：[Preview](./manual-en.md) · [Download PDF](https://github.com/Synmetabio/SynMetabio-EpiSense/releases/download/v1.0.0/User_Manual_SynMetabio_EpiSense_v1.0_EN.pdf)
 
 使用手册包含软件功能、设备连接、基线标定、实时监测、动作识别、数据录制与回放及常见问题说明。
 
